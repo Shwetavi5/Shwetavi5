@@ -41,3 +41,4 @@ I build reliable data pipelines, design relational databases, and turn raw data 
 ## 📫 Connect
 
 - 📊 [Tableau Public](https://public.tableau.com/app/profile/fnu.shwetarni)
+- 💼 [LinkedIn](https://www.linkedin.com/in/shwetarani16)
